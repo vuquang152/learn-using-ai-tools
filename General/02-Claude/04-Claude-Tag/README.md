@@ -4,7 +4,36 @@
 
 | Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
 | --- | --- | --- |
-| [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | Giao việc cho Claude Tag và kiểm đầu ra trong Slack. | [Bài recap trong Slack](#thực-hành-recap-trong-slack) |
+| [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | Giao việc cho Claude Tag và kiểm đầu ra trong Slack. | [Lộ trình đủ 11 bài](#lộ-trình-11-bài) |
+
+Học trên workspace Slack đã bật Claude Tag và kênh thử được phép sử dụng. Có thể dùng [bản chép Slack Sao Mai](./practice/README.md) để luyện đủ các tình huống trước khi thử thật. Khi dùng tính năng theo lịch hoặc phản hồi chủ động, ghi rõ phạm vi và cách dừng.
+
+## Lộ trình 11 bài
+
+### Get started with Claude Tag
+
+1. [Tag Claude và kiểm phản hồi đầu tiên](./lessons/01-tag-claude.md)
+2. [Dùng Claude trong DM](./lessons/02-claude-in-a-dm.md)
+3. [Giao việc trong kênh công khai](./lessons/03-public-channel.md)
+4. [Làm việc trong kênh riêng](./lessons/04-private-channel.md)
+5. [Chọn đúng nơi để giao việc](./lessons/05-choose-the-place.md)
+
+### Shape how Claude works in your channels
+
+6. [Cải thiện kết quả với memory và chỉ dẫn kênh](./lessons/06-memory-and-instructions.md)
+7. [Cho Claude phản hồi khi không được tag](./lessons/07-proactivity.md)
+8. [Đặt công việc định kỳ theo lịch](./lessons/08-scheduled-routines.md)
+
+### Run one task well
+
+9. [Viết yêu cầu Claude có thể thực hiện](./lessons/09-write-a-request.md)
+
+### Expand Claude's ownership to larger tasks and ongoing work
+
+10. [Mở rộng trách nhiệm từ việc đơn lẻ sang việc liên tục](./lessons/10-expand-ownership.md)
+11. [Rà soát thói quen làm việc của nhóm](./lessons/11-review-team-habits.md)
+
+Sau bài cuối, lưu recap, bảng rà soát và làm [câu hỏi ôn tập có đáp án](./review-and-quiz.md). Quiz và badge chính thức nằm trên Academy.
 
 ## Thực hành recap trong Slack
 

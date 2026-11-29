@@ -6,7 +6,8 @@ Roadmap hiện chỉ ưu tiên lộ trình [General](./General/README.md). Nội
 
 - [x] Foundations chung về giao việc, context và kiểm chứng.
 - [x] Claude 101 làm khóa mở đầu trước các nhánh giao việc nhiều bước, Code, Tag và Platform.
-- [ ] Hoàn thiện năm khóa cơ bản theo [Roadmap Claude](./General/02-Claude/ROADMAP.md), sau đó đến Learn the products, Become AI fluent và Build with the API.
+- [x] Hoàn thiện năm khóa cơ bản theo [Roadmap Claude](./General/02-Claude/ROADMAP.md).
+- [ ] Tiếp tục Learn the products, Become AI fluent và Build with the API theo Roadmap Claude.
 - [x] Project Python chạy cục bộ cho Messages API, prompt eval và tool calling với dữ liệu mẫu và test.
 - [x] OpenAI theo ChatGPT, Work, Codex và API Platform.
 

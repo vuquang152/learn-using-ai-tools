@@ -6,7 +6,7 @@ Bắt đầu với năm khóa cơ bản để làm quen với Claude, Claude Cod
 
 | Giai đoạn | Số khóa | Trọng tâm |
 | --- | ---: | --- |
-| [1. Start your journey](./ROADMAP.md#start-your-journey) | 5 | Học cách dùng năm sản phẩm qua các khóa cơ bản. Đây là ưu tiên hiện tại. |
+| [1. Start your journey](./ROADMAP.md#start-your-journey) | 5 | Học cách dùng năm sản phẩm qua các khóa cơ bản. Đã có đủ 5 khóa tiếng Việt. |
 | [2. Learn the products](./ROADMAP.md#learn-the-products) | 7 | Đi sâu vào Claude Code, subagents, skills, MCP và triển khai trong tổ chức. |
 | [3. Become AI fluent](./ROADMAP.md#become-ai-fluent) | 12 | Học cách giao việc, đánh giá kết quả và phối hợp với AI theo vai trò. |
 | [4. Build with the API](./ROADMAP.md#build-with-the-api) | 5 | Tích hợp Messages API, tool use, evals và triển khai trên cloud. Học sau cùng vì chuyên sâu hơn. |
@@ -17,9 +17,9 @@ Bắt đầu với năm khóa cơ bản để làm quen với Claude, Claude Cod
 | --- | --- | --- |
 | 1 | [Claude 101](./01-Claude/README.md#claude-101) | Đủ 13 bài, có dữ liệu mẫu và đáp án. |
 | 2 | [Claude Code 101](./03-Claude-Code/01-Claude-Code-101/README.md) | Đủ 12 bài, có repo và cấu hình mẫu để thực hành. |
-| 3 | [Introduction to Claude Cowork](./02-Cowork/README.md) | Có bài giao việc nhiều bước. Đây là khóa tiếp theo cần biên soạn đầy đủ. |
-| 4 | [Introduction to Claude Tag](./04-Claude-Tag/README.md) | Có bài recap từ thread Slack. Chưa có trọn khóa. |
-| 5 | [Claude Platform 101](./05-Claude-Platform/README.md) | Có bài khởi động phân loại ticket. Chưa có trọn khóa. |
+| 3 | [Introduction to Claude Cowork](./02-Cowork/README.md) | Đủ 14 bài, có workspace mẫu, bộ ca eval và đáp án. |
+| 4 | [Introduction to Claude Tag](./04-Claude-Tag/README.md) | Đủ 11 bài, có kịch bản Slack và đáp án tự kiểm. |
+| 5 | [Claude Platform 101](./05-Claude-Platform/02-Claude-Platform-101/README.md) | Đủ 13 bài, có lab Python và test cục bộ. |
 
 Claude Platform 101 ở giai đoạn đầu để làm quen với nền tảng. Các khóa tích hợp API chuyên sâu nằm ở giai đoạn 4.
 

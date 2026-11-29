@@ -1,6 +1,6 @@
 # Roadmap Claude
 
-Roadmap dùng đúng bốn nhóm trên [Claude Academy Courses](https://academy.claude.com/courses) để xác định thứ tự biên soạn. Nội dung vẫn nằm trong [thư mục theo sản phẩm](./README.md) để dễ tra cứu. Ưu tiên hiện tại là hoàn thiện ba khóa cơ bản còn thiếu, theo thứ tự Cowork → Tag → Platform 101.
+Roadmap dùng đúng bốn nhóm trên [Claude Academy Courses](https://academy.claude.com/courses) để xác định thứ tự biên soạn. Nội dung vẫn nằm trong [thư mục theo sản phẩm](./README.md) để dễ tra cứu. Giai đoạn cơ bản đã đủ năm khóa. Giai đoạn kế tiếp theo roadmap là Learn the products.
 
 Đánh dấu hoàn thành khi bản tiếng Việt bao phủ các bài của mục lục chính thức và có thực hành với đầu vào, kết quả mong đợi và cách tự kiểm. Một bài minh họa có thể được dùng trước khi biên soạn trọn khóa. Quiz chính thức và badge nằm trên Academy.
 
@@ -10,11 +10,11 @@ Roadmap dùng đúng bốn nhóm trên [Claude Academy Courses](https://academy.
 | --- | --- | --- |
 | 1 | [Claude 101](https://academy.claude.com/courses/claude-101) | **Đủ 13 bài.** Có tình huống xuyên suốt, dữ liệu mẫu và đáp án. [Lộ trình tiếng Việt](./01-Claude/README.md#claude-101) |
 | 2 | [Claude Code 101](https://academy.claude.com/courses/claude-code-101) | **Đủ 12 bài.** Có repo Ticket Labels, test và cấu hình mẫu. [Lộ trình tiếng Việt](./03-Claude-Code/01-Claude-Code-101/README.md) |
-| 3 | [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | **Ưu tiên kế tiếp.** Đối chiếu 14 bài và phát triển bài giao việc nhiều bước thành lộ trình hoàn chỉnh. [Bài hiện có](./02-Cowork/README.md) |
-| 4 | [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | **Chờ biên soạn.** Đối chiếu 11 bài và mở rộng từ bài recap trong Slack. [Bài hiện có](./04-Claude-Tag/README.md) |
-| 5 | [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | **Chờ biên soạn.** Đối chiếu 13 bài và dùng bài phân loại ticket làm điểm bắt đầu. [Bài khởi động](./05-Claude-Platform/README.md#bài-khởi-động) |
+| 3 | [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | **Đủ 14 bài.** Có workspace mẫu, bộ ca eval, đáp án và bài tổng hợp. [Lộ trình tiếng Việt](./02-Cowork/README.md) |
+| 4 | [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | **Đủ 11 bài.** Có bản chép Slack, ca diễn tập và đáp án. [Lộ trình tiếng Việt](./04-Claude-Tag/README.md) |
+| 5 | [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | **Đủ 13 bài.** Có lab Python, dữ liệu giả, test và câu hỏi ôn tập. [Lộ trình tiếng Việt](./05-Claude-Platform/02-Claude-Platform-101/README.md) |
 
-Mốc hoàn thành giai đoạn là **5/5 khóa cơ bản** có nội dung tiếng Việt. Hiện có **2/5**.
+Hiện có **5/5 khóa cơ bản** có nội dung tiếng Việt.
 
 ## Learn the products
 

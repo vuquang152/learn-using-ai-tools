@@ -4,7 +4,7 @@
 
 | Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
 | --- | --- | --- |
-| [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Làm quen với Claude Platform và API. | — |
+| [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Làm quen với Claude Platform và API. | [Lộ trình đủ 13 bài và lab Python](./02-Claude-Platform-101/README.md) |
 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Xây ứng dụng với Messages API, evals, tool use, RAG, MCP và agents. | [Lộ trình và project Python](./01-Building-with-the-Claude-API/README.md) |
 | [Tool use with the Messages API](https://academy.claude.com/courses/tool-use-with-the-messages-api) | Khai báo công cụ và xử lý vòng lặp tool calls với Messages API. | [Bài tool use](./01-Building-with-the-Claude-API/04-tool-use.md) |
 | [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | Thiết kế dữ liệu và tiêu chí đánh giá đầu ra. | [Bài prompt evaluation](./01-Building-with-the-Claude-API/02-prompt-evaluation.md) |
@@ -15,7 +15,7 @@
 
 ## Lộ trình thực hành
 
-[Building with the Claude API](./01-Building-with-the-Claude-API/README.md) là khóa thực hành Python từ Messages API đến evals, tool use, RAG, MCP và agents. Thử bài phân loại ngắn dưới đây để làm quen với bài toán dùng xuyên suốt khóa.
+Bắt đầu với [Claude Platform 101](./02-Claude-Platform-101/README.md). [Building with the Claude API](./01-Building-with-the-Claude-API/README.md) nằm ở giai đoạn chuyên sâu của roadmap. Bài khởi động dưới đây làm quen với tình huống dùng xuyên suốt.
 
 ## Bài khởi động
 
