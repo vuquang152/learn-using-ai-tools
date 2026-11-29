@@ -1,42 +1,25 @@
 # Learn Using AI Tools
 
-Kho tài liệu tiếng Việt giúp học cách sử dụng AI cho công việc theo hướng có lộ trình, có bài thực hành và có tiêu chí kiểm chứng kết quả.
+Kho tutorial tiếng Việt để học cách dùng AI tools qua công việc thật, artifact thật và bằng chứng kiểm chứng.
 
-Mục tiêu của dự án không phải là sưu tầm thật nhiều công cụ. Nội dung tập trung vào một số công cụ tiêu biểu, các kỹ năng có thể chuyển giao giữa công cụ và những workflow dùng được trong công việc thực tế.
+## Trọng tâm hiện tại: General
 
-## Hai lộ trình chính
+Lộ trình General bắt đầu với Foundations dùng chung, sau đó chia theo sản phẩm của Claude và OpenAI. n8n và NotebookLM có nhánh riêng. Skills, Plugins và Projects dùng chung cho các nhánh. [Mục lục General](./General/README.md)
 
-### [General](./General/README.md)
+## Software Engineering
 
-Dành cho mọi đối tượng. Lộ trình bao gồm kiến thức nền tảng, ChatGPT, Claude, NotebookLM, n8n và các workflow phổ biến như nghiên cứu, viết, học tập, phân tích dữ liệu và tự động hóa.
+[SoftwareEngineering](./SoftwareEngineering/README.md) được giữ nguyên để tham khảo, nhưng không nằm trong phạm vi phát triển hiện tại.
 
-### [Software Engineering](./SoftwareEngineering/README.md)
+## Cách học
 
-Dành cho kỹ sư phần mềm. Nội dung đi sâu vào Claude Code, Codex, agentic coding, cách làm việc với codebase và các chuyên ngành theo thứ tự ưu tiên:
+1. Học Foundations rồi chọn sản phẩm theo công việc muốn thực hành.
+2. Dùng dữ liệu mẫu trong workspace, notebook hoặc repository phù hợp với bài.
+3. Hoàn thành artifact, diff/test/log và ca lỗi của từng bài.
+4. Học thêm tool, skill hoặc plugin khi nó giải quyết nhu cầu cụ thể.
+5. Hoàn thành một project tích hợp ở cuối lộ trình.
 
-1. Backend — Java/Spring
-2. DevOps
-3. Frontend — React
-4. AI Engineering
-5. Data Engineering
-6. Mobile
-7. Game Development
+## Theo dõi thay đổi
 
-## Cách học đề xuất
+Xem [ChangeLog](./ChangeLog/README.md). Khi prompt chứa tín hiệu `<commit>`, agent tạo/cập nhật bản ghi ngày hiện tại cho các thay đổi chưa commit so với `HEAD`. Tín hiệu này không tự tạo Git commit.
 
-1. Đọc `00-Start-Here` của lộ trình đã chọn.
-2. Hoàn thành lần lượt các thư mục được đánh số.
-3. Làm bài thực hành thay vì chỉ đọc ví dụ.
-4. Đối chiếu kết quả với tiêu chí hoàn thành và checklist kiểm chứng.
-5. Hoàn thành ít nhất một project trên dữ liệu hoặc codebase thực tế.
-
-## Nguyên tắc nội dung
-
-- Tài liệu sử dụng tiếng Việt; thuật ngữ chuyên môn giữ nguyên tiếng Anh khi cần.
-- Dạy cách tư duy và xây workflow, không phụ thuộc quá mức vào giao diện hiện tại của tool.
-- Mọi nội dung quan trọng phải có ví dụ, bài thực hành và cách kiểm chứng.
-- Không coi đầu ra của AI là đúng nếu chưa được xác minh.
-- Không đưa secret, dữ liệu cá nhân, dữ liệu khách hàng hoặc mã nguồn nhạy cảm vào AI khi chưa được phép.
-- Ưu tiên chiều sâu với ChatGPT, Claude, Claude Code và Codex; chỉ thêm tool khác khi nó giải quyết một nhóm vấn đề khác biệt.
-
-Xem kế hoạch phát triển tại [ROADMAP.md](./ROADMAP.md) và quy chuẩn biên soạn tại [CONTRIBUTING.md](./CONTRIBUTING.md).
+Xem kế hoạch tại [ROADMAP.md](./ROADMAP.md) và quy chuẩn biên soạn tại [CONTRIBUTING.md](./CONTRIBUTING.md).

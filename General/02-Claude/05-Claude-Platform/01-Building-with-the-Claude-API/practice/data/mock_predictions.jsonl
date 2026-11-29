@@ -1,0 +1,7 @@
+{"id":"E01","response":"{\"label\":\"billing\",\"evidence\":\"tính phí hai lần\"}"}
+{"id":"E02","response":"{\"label\":\"technical\",\"evidence\":\"Không tải được PDF\"}"}
+{"id":"E03","response":"{\"label\":\"needs_clarification\",\"evidence\":\"Tôi cần giúp\"}"}
+{"id":"E04","response":"{\"label\":\"needs_clarification\",\"evidence\":\"\"}"}
+{"id":"E05","response":"{\"label\":\"billing\","}
+{"id":"E06","response":"{\"label\":\"billing\",\"evidence\":\"Tải tài liệu bị lỗi\"}"}
+{"id":"E07","response":"{\"label\":\"billing\",\"evidence\":\"lịch họp\"}"}

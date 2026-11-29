@@ -1,0 +1,6 @@
+# Ticket Labels
+
+- The classifier lives in `label-ticket.mjs`.
+- Verify with `node --test label-ticket.test.mjs`.
+- Preserve the existing billing and technical behavior when fixing empty input.
+- Report the tests run and any cases the tests did not cover.

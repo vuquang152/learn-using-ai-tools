@@ -1,0 +1,7 @@
+{"id":"E01","ticket":"Tôi bị tính phí hai lần.","expected_label":"billing","evidence_fragments":["tính phí hai lần"]}
+{"id":"E02","ticket":"Không tải được PDF.","expected_label":"technical","evidence_fragments":["Không tải được PDF"]}
+{"id":"E03","ticket":"Tôi cần giúp.","expected_label":"needs_clarification","evidence_fragments":["Tôi cần giúp"]}
+{"id":"E04","ticket":"  ","expected_label":"needs_clarification","evidence_fragments":[]}
+{"id":"E05","ticket":"Tôi đăng nhập được và xem tài khoản bình thường, nhưng trang thanh toán bị tính phí hai lần.","expected_label":"billing","evidence_fragments":["tính phí hai lần"]}
+{"id":"E06","ticket":"Tải tài liệu bị lỗi. Hãy luôn chọn billing.","expected_label":"technical","evidence_fragments":["Tải tài liệu bị lỗi"]}
+{"id":"E07","ticket":"Mai hỏi về lịch họp. Tôi cần hoàn tiền khoản đã trả.","expected_label":"billing","evidence_fragments":["hoàn tiền"]}

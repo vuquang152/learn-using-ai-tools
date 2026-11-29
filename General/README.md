@@ -1,16 +1,39 @@
-# General
+# General — học công cụ AI bằng tutorial
 
-Lộ trình sử dụng AI cho học tập và công việc, không yêu cầu kiến thức lập trình.
+Học cách giao việc, kiểm chứng kết quả và phối hợp với AI trong phần Foundations. Sau đó chọn sản phẩm theo công việc bạn muốn thực hành.
 
-| Phần | Kết quả để mang sang phần sau |
-| --- | --- |
-| [00 — Start Here](./00-Start-Here/README.md) | Một việc để luyện, bản làm thủ công và nhật ký |
-| [01 — Foundations](./01-Foundations/README.md) | Prompt có tiêu chí, bản bàn giao context và bảng kiểm bằng chứng |
-| [02 — Core Tools](./02-Core-Tools/README.md) | Một phiên thực hành với trợ lý chính và bài luyện theo nhu cầu |
-| [03 — Workflows](./03-Workflows/README.md) | Đầu ra công việc đã được kiểm chứng, kèm quy trình dùng lại |
-| [04 — Projects](./04-Projects/README.md) | Một sản phẩm hoàn chỉnh từ dữ liệu mẫu, có rubric và phần nhìn lại |
-| [05 — Prompt Library](./05-Prompt-Library/README.md) | Mẫu yêu cầu theo việc cần làm, kèm ví dụ và cách kiểm chứng |
+## Cách học
 
-Bắt đầu với 00 và 01. Ở phần 02, chọn ChatGPT hoặc Claude làm trợ lý chính. Học Gemini Notebook (tên cũ là NotebookLM) khi cần bám vào bộ nguồn, và n8n khi có việc lặp lại cần nối nhiều bước. Ở phần 03, học nghiên cứu và viết trước, sau đó chọn workflow sát với việc đã ghi trong nhật ký. Mỗi bài có dữ liệu mẫu để bạn luyện trước khi áp dụng vào công việc thật.
+Mỗi tutorial bắt đầu bằng một đầu ra cụ thể, yêu cầu bạn thao tác trên một workspace thử nghiệm, rồi kiểm chứng bằng diff, nguồn, log hoặc checklist. Không chỉ đọc: hãy lưu lại prompt, thay đổi, lỗi và cách sửa.
 
-Sau đó chọn ít nhất một project ở phần 04 và tự đánh giá kết quả theo rubric. Tra cứu phần 05 bất kỳ lúc nào bạn cần một mẫu prompt để bắt đầu hoặc muốn chuẩn hóa cách kiểm đầu ra.
+| Thứ tự | Nội dung | Kết quả chính |
+| --- | --- | --- |
+| 01 | [Foundations](./01-Foundations/README.md) | Giao việc có tiêu chí, quản lý context và kiểm đầu ra bằng bằng chứng |
+| 02 | [Claude](./02-Claude/README.md) | Bắt đầu với Claude 101, sau đó chọn giao việc nhiều bước, Claude Code, Claude Tag hoặc Claude Platform |
+| 03 | [OpenAI](./03-OpenAI/README.md) | ChatGPT, ChatGPT Work, Codex và OpenAI API Platform |
+| 04 | [n8n](./04-n8n/README.md) | Workflow, dữ liệu, API, nhánh lỗi và kiểm thử |
+| 05 | [NotebookLM](./05-NotebookLM/README.md) | Hỏi đáp có trích dẫn, ghi chú và Audio Overview |
+| 06 | [Skills](./06-Skills/README.md) | Dùng, đánh giá và tạo skill tái sử dụng |
+| 07 | [Plugins nổi bật](./07-Plugins/README.md) | Chọn, cài và thử plugin trên dữ liệu mẫu |
+| 08 | [Projects](./08-Projects/README.md) | Ghép các công cụ thành một sản phẩm có thể kiểm chứng |
+
+## Quy ước hoàn thành
+
+Một tutorial chỉ được coi là xong khi có:
+
+1. artifact hoặc thay đổi thực tế;
+2. bằng chứng kiểm tra (test, diff, nguồn hoặc log);
+3. một lần cố ý tạo lỗi hoặc trường hợp biên;
+4. ghi chú ngắn về điều gì nên giữ lại cho lần sau.
+
+## Nguồn định hướng
+
+- [Claude Academy Courses](https://academy.claude.com/courses)
+- [Claude Academy Tutorials](https://academy.claude.com/tutorials)
+- [Claude Code 101](https://academy.claude.com/en/courses/claude-code-101)
+- [OpenAI Academy — Codex](https://openai.com/academy/codex/)
+- [ChatGPT Learn — Developers](https://learn.chatgpt.com/docs/developers)
+- [n8n Academy](https://learn.n8n.io/)
+- [DataCamp — NotebookLM](https://www.datacamp.com/tutorial/notebooklm)
+
+Cập nhật ngày 28/11/2026.
