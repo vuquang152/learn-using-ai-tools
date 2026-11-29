@@ -10,7 +10,7 @@ Mỗi tutorial bắt đầu bằng một đầu ra cụ thể, yêu cầu bạn 
 | --- | --- | --- |
 | 01 | [Foundations](./01-Foundations/README.md) | Giao việc có tiêu chí, quản lý context và kiểm đầu ra bằng bằng chứng |
 | 02 | [Claude](./02-Claude/README.md) | Bắt đầu với Claude 101, sau đó chọn giao việc nhiều bước, Claude Code, Claude Tag hoặc Claude Platform |
-| 03 | [OpenAI](./03-OpenAI/README.md) | ChatGPT, ChatGPT Work, Codex và OpenAI API Platform |
+| 03 | [OpenAI](./03-OpenAI/README.md) | Lộ trình OpenAI Academy, ChatGPT/Codex/API, plugins và skills |
 | 04 | [n8n](./04-n8n/README.md) | Workflow, dữ liệu, API, nhánh lỗi và kiểm thử |
 | 05 | [NotebookLM](./05-NotebookLM/README.md) | Hỏi đáp có trích dẫn, ghi chú và Audio Overview |
 | 06 | [Skills](./06-Skills/README.md) | Dùng, đánh giá và tạo skill tái sử dụng |
@@ -31,9 +31,9 @@ Một tutorial chỉ được coi là xong khi có:
 - [Claude Academy Courses](https://academy.claude.com/courses)
 - [Claude Academy Tutorials](https://academy.claude.com/tutorials)
 - [Claude Code 101](https://academy.claude.com/en/courses/claude-code-101)
-- [OpenAI Academy — Codex](https://openai.com/academy/codex/)
+- [OpenAI Academy Courses](https://academy.openai.com/pages/courses?linkMenu=Courses)
 - [ChatGPT Learn — Developers](https://learn.chatgpt.com/docs/developers)
 - [n8n Academy](https://learn.n8n.io/)
 - [DataCamp — NotebookLM](https://www.datacamp.com/tutorial/notebooklm)
 
-Cập nhật ngày 28/11/2026.
+Cập nhật ngày 29/11/2026.

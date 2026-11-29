@@ -1,6 +1,12 @@
 # Codex
 
-Phần này dựa trên OpenAI Academy Codex và ChatGPT Learn. Mục tiêu là dùng Codex như một coding agent làm việc trực tiếp với workspace, không dừng ở hỏi đáp hoặc sinh code snippet.
+Phần này đi theo ba khóa Codex trong nhóm Build with AI của OpenAI Academy. Mục tiêu là dùng Codex như một coding agent làm việc trực tiếp với workspace, không dừng ở hỏi đáp hoặc sinh code snippet.
+
+| Khóa Academy | Nội dung repo dùng để thực hành |
+| --- | --- |
+| [Get Started with Codex](https://academy.openai.com/public/courses/get-started-with-codex-jkhsq) | Bài 1–3: scope task thật, cung cấp context, kiểm diff/test và đưa bằng chứng review. |
+| [Extend Codex Workflows](https://academy.openai.com/public/courses/extend-codex-workflows-4e61p) | Bài 4, sau đó học [Plugins và Skills cho OpenAI](../05-Plugins-and-Skills/README.md). |
+| [Scale Codex Across Governed Teams and Systems](https://academy.openai.com/public/courses/scale-codex-across-teams-and-systems-jr83a) | Chưa có tutorial bao phủ coordination và governance ở quy mô nhóm. |
 
 ## Lộ trình
 
@@ -9,7 +15,7 @@ Phần này dựa trên OpenAI Academy Codex và ChatGPT Learn. Mục tiêu là 
 3. [Review, môi trường và worktree](./03-review-environments-worktrees.md)
 4. [Automation và integrations](./04-automation-and-integrations.md)
 
-Sau bốn tutorial, tiếp tục sang [Skills](../../06-Skills/README.md) và [Plugins](../../07-Plugins/README.md).
+Sau bốn tutorial, tiếp tục sang [Plugins và Skills cho OpenAI](../05-Plugins-and-Skills/README.md). Hai phần dùng chung [Skills](../../06-Skills/README.md) và [Plugins](../../07-Plugins/README.md) vẫn hữu ích khi cần so sánh giữa các agent host.
 
 ## Chuẩn hoàn thành
 
@@ -17,10 +23,10 @@ Bạn phải có một task được Codex triển khai end-to-end, một review
 
 ## Nguồn chính
 
-- [OpenAI Academy — Codex](https://openai.com/academy/codex/)
+- [OpenAI Academy Courses — Build with AI](https://academy.openai.com/pages/courses?linkMenu=Courses)
 - [ChatGPT Learn — Developers](https://learn.chatgpt.com/docs/developers)
 - [ChatGPT Learn — Build skills](https://learn.chatgpt.com/docs/build-skills)
 - [ChatGPT Learn — Plugins](https://learn.chatgpt.com/docs/plugins)
 
-Cập nhật ngày 28/11/2026.
+Cập nhật ngày 29/11/2026. Trạng thái bao phủ khóa xem tại [Roadmap OpenAI](../ROADMAP.md#codex).
 
