@@ -2,11 +2,11 @@
 
 ## Khóa học
 
-| Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
+| Khóa trên Claude Academy | Nội dung | Nội dung trong repo |
 | --- | --- | --- |
 | [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | Giao việc cho Claude Tag và kiểm đầu ra trong Slack. | [Lộ trình đủ 11 bài](#lộ-trình-11-bài) |
 
-Học trên workspace Slack đã bật Claude Tag và kênh thử được phép sử dụng. Có thể dùng [bản chép Slack Sao Mai](./practice/README.md) để luyện đủ các tình huống trước khi thử thật. Khi dùng tính năng theo lịch hoặc phản hồi chủ động, ghi rõ phạm vi và cách dừng.
+Có thể đọc để hiểu cách chọn DM, kênh công khai hoặc kênh riêng, rồi mở rộng sang memory và routines. Các ví dụ dùng [bản chép Slack Sao Mai](./practice/README.md). Để thử thật, cần workspace đã bật Claude Tag và kênh được phép dùng.
 
 ## Lộ trình 11 bài
 
@@ -33,9 +33,12 @@ Học trên workspace Slack đã bật Claude Tag và kênh thử được phép
 10. [Mở rộng trách nhiệm từ việc đơn lẻ sang việc liên tục](./lessons/10-expand-ownership.md)
 11. [Rà soát thói quen làm việc của nhóm](./lessons/11-review-team-habits.md)
 
-Sau bài cuối, lưu recap, bảng rà soát và làm [câu hỏi ôn tập có đáp án](./review-and-quiz.md). Quiz và badge chính thức nằm trên Academy.
+Sau phần lý thuyết có thể mở [câu hỏi ôn tập có đáp án](./review-and-quiz.md). Quiz và badge chính thức nằm trên Academy.
 
 ## Thực hành recap trong Slack
+
+<details>
+<summary>Xem ví dụ recap từng bước</summary>
 
 **Đầu ra** là một bản recap quyết định và việc còn mở trong thread Slack thử nghiệm. Cần workspace đã bật Claude Tag. Có thể diễn tập bằng bản chép thread nếu bạn chưa có quyền truy cập.
 
@@ -45,3 +48,5 @@ Sau bài cuối, lưu recap, bảng rà soát và làm [câu hỏi ôn tập có
 4. Lưu prompt và bảng đối chiếu từng dòng với tin nhắn gốc. Bằng chứng đạt là hai quyết định, một đề xuất và một mục chưa có hạn đều được phân loại đúng.
 
 Nguồn: [Claude Academy — Claude Tag](https://academy.claude.com/products/tag).
+
+</details>

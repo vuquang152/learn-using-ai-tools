@@ -1,16 +1,15 @@
-# 3. Viết prompt và đánh giá
+# 3. Viết prompt và đánh giá câu trả lời
 
-**Đầu ra:** Hai phiên bản prompt và bảng chấm trước/sau.
+Prompt là yêu cầu bạn đưa cho ChatGPT. Một prompt tốt giúp mô hình biết công việc, thông tin cần dùng, hình thức đầu ra và những giới hạn ảnh hưởng đến kết quả. Với việc đơn giản, một câu rõ ràng thường đủ. Chi tiết thêm hữu ích khi chúng thay đổi cách xử lý. [ChatGPT Learn — Prompting](https://learn.chatgpt.com/docs/prompting)
 
-Prompt hữu ích giúp xác định mục tiêu, người đọc, nguồn, định dạng và giới hạn. Chuẩn bị tiêu chí trước khi chạy để có thể chấm hai đầu ra theo cùng một cách. [ChatGPT Learn — Prompting](https://learn.chatgpt.com/docs/prompting)
+## Ví dụ từ yêu cầu chung đến yêu cầu dễ kiểm
 
-1. Dùng prompt ban đầu của bài 1 làm v1. Chuẩn bị v2 theo mẫu dưới đây và giữ nguyên [nguồn A, B](../../practice/weekly-update-sources.md).
+Yêu cầu “Tóm tắt tiến độ” giao đúng chủ đề nhưng để mô hình tự chọn kỳ, cấu trúc và nội dung. Yêu cầu sau làm rõ các quyết định đó:
 
-   > Soạn bản tin kỳ 09–15/11 cho nhóm vận hành. Dùng A và B. Lập bảng Mốc, Hạn, Trạng thái, Nguồn. Dùng kế hoạch cho hạn, dùng cập nhật đã xác nhận cho trạng thái. Ghi “chưa có dữ liệu” khi thiếu xác nhận. Kết thúc bằng một câu hỏi cần theo dõi. Chỉ tạo bản nháp.
+> Soạn bản tin kỳ 09–15/11 cho nhóm vận hành. Trình bày bảng Mốc, Hạn, Trạng thái, Nguồn. Lấy hạn từ kế hoạch đã duyệt và trạng thái từ cập nhật đã xác nhận. Ghi “chưa có dữ liệu” khi thiếu xác nhận.
 
-2. Chạy v2 trong chat mới. Với mỗi bản, chấm 1 điểm cho từng mục: đủ ba mốc, đúng hạn, đúng trạng thái, xử lý thiếu dữ liệu, và nguồn hỗ trợ dữ kiện. Ghi lỗi cụ thể nếu một mục không đạt.
-3. Nếu v2 vẫn sai, sửa đúng yêu cầu gây hiểu nhầm rồi chạy lại trên cùng dữ liệu. Nếu cả hai bản đều đạt, ghi một khác biệt có thể quan sát hoặc kết luận hai bản ngang nhau theo rubric.
+Hai đầu ra có thể được so trên cùng bộ nguồn theo năm tiêu chí: đủ mốc, đúng hạn, đúng trạng thái, rõ dữ liệu thiếu và có căn cứ. Khi so sánh, giữ đầu vào giống nhau để thấy điểm khác do cách giao việc.
 
-**Tình huống lỗi:** Thử bỏ B3 và giữ yêu cầu cũ. Bản sửa phải đánh dấu M2 thiếu dữ liệu, không suy ra từ hạn.
+## Chỉnh prompt theo nguyên nhân
 
-**Bằng chứng:** Lưu prompt, hai đầu ra, điểm từng tiêu chí và cách sửa một ca lỗi. Tự hỏi vì sao cần giữ cùng đầu vào khi so v1 với v2.
+Nếu đầu ra sai vì thiếu nguồn, bổ sung nguồn. Nếu mô hình lẫn hạn với ngày hoàn thành, mô tả quy tắc cho từng trường. Nếu đúng dữ kiện nhưng quá dài, chỉnh yêu cầu về độ dài hoặc người đọc. Một vòng sửa hiệu quả thường chỉ thay điều cần sửa, ví dụ “Giữ nguyên bảng. Rút phần nhận xét còn hai câu và giữ các ID nguồn”.

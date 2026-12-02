@@ -2,15 +2,15 @@
 
 ## Khóa học
 
-| Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
+| Khóa trên Claude Academy | Nội dung | Nội dung trong repo |
 | --- | --- | --- |
 | [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | Giao việc nhiều bước, thiết lập workspace và kiểm đầu ra. | [Lộ trình tiếng Việt đủ 14 bài](#lộ-trình-14-bài) |
 
-## Chuẩn bị
+## Cách đọc khóa
 
 Khóa học phù hợp sau [Claude 101](../01-Claude/README.md#claude-101). Academy có 14 bài, khoảng 2,5 giờ và một quiz. Bài dùng tệp trên máy cần Claude Desktop. Học trực tiếp cần gói Claude được hỗ trợ. Chrome, Microsoft 365 và marketplace phụ thuộc vào ứng dụng hoặc quyền của workspace. Nếu tên hoặc vị trí điều khiển đã đổi, dùng hướng dẫn của bài Academy tương ứng.
 
-Sao chép [workspace Sao Mai](./practice/README.md) để dùng xuyên suốt. Sau mỗi bài, lưu đầu ra, nguồn đối chiếu và cách bạn xử lý ca lỗi. Bạn có thể diễn tập bằng bản chép hoặc bản nháp cục bộ khi chưa có tính năng, rồi ghi rõ phần đã thử.
+Các bài đọc đi từ giao nhiệm vụ, chọn phạm vi và duyệt bản nháp đến ngữ cảnh dài hạn, Skills và Plugins. Ví dụ dùng tình huống Sao Mai. Có thể mở [workspace mẫu](./practice/README.md) khi cần xem dữ liệu và thao tác từng bước.
 
 ## Lộ trình 14 bài
 
@@ -40,8 +40,8 @@ Sao chép [workspace Sao Mai](./practice/README.md) để dùng xuyên suốt. S
 13. [Chia sẻ plugin và quy trình với nhóm](./lessons/13-share-with-team.md)
 14. [Tổng kết và bước tiếp theo](./lessons/14-wrap-up.md)
 
-## Thực hành giao việc nhiều bước
+## Ví dụ giao việc nhiều bước
 
-Nếu muốn mở lại bài đã có trước đây, xem [bài 4](./lessons/04-first-task-loop.md). Bài 14 ghép đầu ra này với bảng kiểm nguồn, kết quả eval và phiếu bàn giao.
+[Bài 4](./lessons/04-first-task-loop.md) giải thích vòng giao việc và duyệt đầu ra. [Bài 14](./lessons/14-wrap-up.md) tổng hợp cách vận hành một việc định kỳ.
 
-Sau khi tự làm, dùng [kết quả tham chiếu](./practice/expected-results.md) và [câu hỏi ôn tập](./review-and-quiz.md) để kiểm. Quiz chính thức và badge nằm trên [Claude Academy](https://academy.claude.com/courses/introduction-to-claude-cowork/quiz-on-claude-cowork).
+Khi muốn đối chiếu ví dụ, mở [kết quả tham chiếu](./practice/expected-results.md) và [câu hỏi ôn tập](./review-and-quiz.md) để kiểm. Quiz chính thức và badge nằm trên [Claude Academy](https://academy.claude.com/courses/introduction-to-claude-cowork/quiz-on-claude-cowork).

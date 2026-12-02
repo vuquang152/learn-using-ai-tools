@@ -1,13 +1,11 @@
-# 4. Thêm ngữ cảnh
+# 4. Cung cấp ngữ cảnh
 
-**Đầu ra:** Bản tin có nguồn cho hạn, trạng thái và thông tin còn thiếu.
+Ngữ cảnh gồm thông tin giúp ChatGPT hiểu việc cụ thể như đối tượng đọc, kỳ báo cáo, tài liệu tham chiếu và định nghĩa nội bộ. Dữ liệu quan trọng nên đi kèm nhãn dễ nhận biết. Nếu có nhiều phiên bản, nêu rõ tài liệu nào có thẩm quyền với từng trường.
 
-Ngữ cảnh cần đủ để xử lý đúng việc. Với tài liệu có nhiều phiên bản, chỉ rõ kỳ báo cáo, tài liệu nào được dùng cho từng trường và cách xử lý xung đột.
+## Chọn lượng thông tin vừa đủ
 
-1. Dùng [A, B và C](../../practice/weekly-update-sources.md). Gắn nhãn A là kế hoạch đã duyệt, B là cập nhật đã xác nhận, C là bản nháp cũ chỉ dùng để nhận diện xung đột.
-2. Yêu cầu bản tin gồm bảng ba mốc, phần thiếu thông tin và ghi chú về đề xuất đổi hạn. Mỗi hạn và trạng thái đã xác nhận cần ID nguồn. Với dữ liệu thiếu, yêu cầu ghi đã kiểm nguồn nào.
-3. Mở từng dòng được dẫn và kiểm xem dòng đó có hỗ trợ đúng trường. Đọc kỹ hạn của M3 và số mục đã kiểm của M2.
+Để tóm tắt một đoạn, dán đoạn liên quan và nói mục đích. Khi hỏi từ nhiều tài liệu, thêm tên, ngày, trạng thái phê duyệt và phạm vi cần đọc. Với báo cáo định kỳ, xác định ngày chốt và kỳ báo cáo. Một ví dụ ngắn về định dạng có thể giúp khi cấu trúc đầu ra khó tả, miễn là phân biệt rõ dữ kiện ví dụ với dữ kiện của lần hiện tại. [ChatGPT Learn — Prompting](https://learn.chatgpt.com/docs/prompting)
 
-**Tình huống lỗi:** Đưa C lên đầu và chạy lại. Thứ tự dán nguồn không thay đổi thẩm quyền. Nếu bản tin ghi M3 hạn 18/11, bổ sung quy tắc ưu tiên nguồn vào prompt rồi kiểm lại.
+## Ví dụ về xung đột nguồn
 
-**Bằng chứng:** Lưu bản tin đã sửa và bảng gồm nhận định, ID nguồn, kết quả đối chiếu. Tự hỏi vì sao B2 xác nhận hoàn tất nhưng A2 chỉ xác nhận hạn.
+Trong dự án Mây, kế hoạch đã duyệt ghi M3 hạn 15/11. Bản nháp cũ đề xuất 18/11. Bản tin giữ 15/11, ghi 18/11 là đề xuất chưa duyệt và ghi trạng thái M3 là chưa xác nhận nếu cập nhật không đề cập. Thứ tự đưa tệp vào không quyết định thẩm quyền. Nếu hai bản đều ghi đã duyệt và chưa rõ bản có hiệu lực, hỏi người quản lý trước khi dùng hạn.

@@ -1,6 +1,6 @@
 # 03 — OpenAI
 
-Phần này bám [OpenAI Academy Courses](https://academy.openai.com/pages/courses?linkMenu=Courses): bắt đầu bằng kỹ năng dùng AI trong công việc, cập nhật release mới khi cần, học nhánh builder với Codex hoặc OpenAI API, rồi chọn nhánh lãnh đạo hoặc giáo dục theo vai trò. Tutorial trong repo bổ sung artifact, failure case và bằng chứng tự kiểm; assessment và badge chính thức vẫn nằm trên Academy.
+Lộ trình bắt đầu với kỹ năng dùng AI trong công việc, sau đó mở rộng sang Codex, OpenAI API, lãnh đạo hoặc giáo dục theo nhu cầu. Các khóa nền tảng giải thích cách chọn và sử dụng công cụ thông qua ví dụ. [OpenAI Academy Courses](https://academy.openai.com/pages/courses?linkMenu=Courses)
 
 ## Thứ tự học
 
@@ -14,7 +14,7 @@ Phần này bám [OpenAI Academy Courses](https://academy.openai.com/pages/cours
 
 ## Tra cứu theo sản phẩm
 
-Ba khóa nền tảng đã có bản thực hành tiếng Việt theo 16 mục công khai của Academy. Bắt đầu với [AI Foundations](./01-ChatGPT/01-AI-Foundations/README.md), tiếp tục với [Applied AI Foundations](./01-ChatGPT/02-Applied-AI-Foundations/README.md) rồi [Agents and Workflows](./02-ChatGPT-Work/01-Agents-and-Workflows/README.md). Cả ba dùng cùng tình huống dự án Mây để người học so sánh kết quả từ một prompt đến một quy trình giao cho agent.
+Ba khóa nền tảng có 16 bài lý thuyết tiếng Việt theo đề cương công khai. Bản tin dự án Mây minh họa cách đi từ một prompt đến một quy trình có thể giao cho agent. [AI Foundations](./01-ChatGPT/01-AI-Foundations/README.md) · [Applied AI Foundations](./01-ChatGPT/02-Applied-AI-Foundations/README.md) · [Agents and Workflows](./02-ChatGPT-Work/01-Agents-and-Workflows/README.md)
 
 | Sản phẩm hoặc chế độ | Tutorial trong repo | Nhóm Academy liên quan |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ Ba khóa nền tảng đã có bản thực hành tiếng Việt theo 16 mục c
 | [ChatGPT Work](./02-ChatGPT-Work/README.md) | Giao đầu ra nhiều bước từ tệp và công cụ | Applied AI Foundations, Agents and Workflows, Learn the latest |
 | [Codex](./03-Codex/README.md) | Giao việc trong repo, kiểm diff và chạy test | Ba khóa Codex trong Build with AI |
 | [OpenAI API Platform](./04-API-Platform/README.md) | Gửi request, kiểm đầu ra và xử lý lỗi | Năm khóa OpenAI API trong Build with AI |
-| [Plugins và Skills](./05-Plugins-and-Skills/README.md) | Chọn, kiểm thử và tạo workflow tái sử dụng cho ChatGPT/Codex | Extend Codex Workflows, Agents and Workflows |
+| [Plugins và Skills](./05-Plugins-and-Skills/README.md) | Hai nhánh thực hành về skill cài riêng và workflow đi kèm plugin, từ tài liệu, bảng tính và media đến software engineering | Extend Codex Workflows, Agents and Workflows |
 
 Xem danh mục đủ 15 khóa, thứ tự và mức độ bao phủ hiện tại tại [Roadmap OpenAI](./ROADMAP.md). Khi thao tác sản phẩm hoặc viết code, đối chiếu thêm [tài liệu OpenAI chính thức](https://developers.openai.com/) vì Academy xác định lộ trình còn tài liệu sản phẩm xác định API và hành vi hiện hành.
 

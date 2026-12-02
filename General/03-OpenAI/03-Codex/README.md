@@ -15,7 +15,7 @@ Phần này đi theo ba khóa Codex trong nhóm Build with AI của OpenAI Acade
 3. [Review, môi trường và worktree](./03-review-environments-worktrees.md)
 4. [Automation và integrations](./04-automation-and-integrations.md)
 
-Sau bốn tutorial, tiếp tục sang [Plugins và Skills cho OpenAI](../05-Plugins-and-Skills/README.md). Hai phần dùng chung [Skills](../../06-Skills/README.md) và [Plugins](../../07-Plugins/README.md) vẫn hữu ích khi cần so sánh giữa các agent host.
+Sau bốn tutorial, chọn [Skills cho Codex](../05-Plugins-and-Skills/01-Skills/README.md) để thử Understand Anything và các workflow cài riêng, hoặc [Plugins cho Codex](../05-Plugins-and-Skills/02-Plugins/README.md) để học cách dùng các workflow đi kèm plugin. Hai phần dùng chung [Skills](../../06-Skills/README.md) và [Plugins](../../07-Plugins/README.md) vẫn hữu ích khi cần so sánh giữa các agent host.
 
 ## Chuẩn hoàn thành
 

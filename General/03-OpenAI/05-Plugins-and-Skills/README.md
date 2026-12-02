@@ -1,57 +1,27 @@
-# Plugins và Skills cho ChatGPT/Codex
+# Skills và Plugins cho ChatGPT/Codex
 
-Phần này dùng thuật ngữ hiện hành của OpenAI:
+Chọn theo việc bạn muốn giao cho Codex, chẳng hạn đối soát công thức trong Excel, kiểm bản in DOCX/PDF, chuyển một frame Figma thành component hoặc tạo phụ đề cho clip. Mỗi workflow trong danh mục có cách cài và gọi, prompt thực tế, cùng tiêu chí đối chiếu kết quả.
 
-- **Skill** là một thư mục workflow có `SKILL.md`, có thể kèm `scripts/`, `references/`, `assets/` và metadata giao diện. Skill nói **làm việc như thế nào**.
-- **MCP server** cung cấp dữ liệu trực tiếp, xác thực, quyền và hành động có kiểm soát. MCP nói agent **có thể đọc hoặc làm gì**.
-- **Plugin** là gói cài đặt có thể chứa một hay nhiều skill, MCP server, hook và metadata. Dùng plugin khi cần phân phối workflow hoặc connector như một đơn vị cài đặt.
+| Nhánh | Nội dung thực hành |
+| --- | --- |
+| [01 — Skills](./01-Skills/README.md) | Cài, gọi, tự viết và kiểm thử `SKILL.md`. Bắt đầu với Understand Anything để khám phá một codebase. Tra cứu thêm workflow cho tài liệu, bảng tính, ảnh, video và software engineering. |
+| [02 — Plugins](./02-Plugins/README.md) | Cài và kiểm thử gói phân phối một hoặc nhiều workflow. Tra cứu skill đi kèm và các thao tác cụ thể mà plugin cung cấp trong Codex. |
 
-Không cần plugin cho mọi workflow. Một quy trình nội bộ, chỉ dùng trong một repository và không cần dữ liệu trực tiếp thường nên bắt đầu bằng skill. Chỉ nâng thành plugin khi cần phân phối, ghép connector hoặc quản lý phiên bản như một bundle.
+## Chọn workflow theo đầu vào và đầu ra
 
-## Chọn đúng hình thức
+- **Skills** đóng gói quy trình và tiêu chí kiểm kết quả. Ví dụ, một skill có thể hướng dẫn Codex tìm công thức lệch trong tệp `.xlsx` và tạo báo cáo đối soát.
+- **Plugins** phân phối skill và có thể kèm công cụ kết nối. Ví dụ, một plugin có thể cung cấp skill thao tác trực tiếp với workbook đang mở hoặc đọc frame từ đường dẫn Figma. Dịch vụ được kết nối quản lý quyền truy cập.
+- Một số skill được phân phối sẵn trong plugin hoặc trong môi trường Codex. Mở bộ chọn của phiên hiện tại để kiểm tên và quyền trước khi dùng.
 
-| Nhu cầu | Nên bắt đầu bằng | Ví dụ |
-| --- | --- | --- |
-| Lặp lại checklist/format, không gọi dịch vụ ngoài | Skill | Review tài liệu theo rubric của nhóm |
-| Cần dữ liệu hoặc hành động trong dịch vụ ngoài | MCP server + skill | Tìm issue rồi tạo status brief |
-| Cần người khác cài cả workflow và connector | Plugin | Bundle quản lý issue cho một team |
-| Chỉ là yêu cầu một lần | Prompt rõ | Tóm tắt một tệp duy nhất |
+Trong Codex CLI, mở `/skills` để xem skill, gõ `$` để chọn tên, hoặc mở `/plugins` để duyệt gói. Trên desktop, dùng mục **Plugins** và bộ chọn trong ô nhập. Codex IDE extension hỗ trợ skill độc lập. Các plugin và kết nối cụ thể phụ thuộc môi trường, tài khoản và chính sách workspace. [OpenAI Docs — Build skills](https://learn.chatgpt.com/docs/build-skills) · [OpenAI Docs — Plugins](https://learn.chatgpt.com/docs/plugins)
 
-## Surface và cách gọi
+## Nguồn GitHub để tra cứu
 
-| Surface | Skill khả dụng | Plugin | Cách gọi thường dùng |
-| --- | --- | --- | --- |
-| ChatGPT web/mobile | Qua plugin hoặc capability được workspace cung cấp | Có | `@plugin` hoặc `@skill` |
-| ChatGPT desktop / Work | Có | Có | `@plugin`, `@skill`, hoặc mô tả task để tự chọn |
-| Codex trong ChatGPT desktop | Có | Có | `$skill` hoặc chọn plugin |
-| Codex CLI | Có | Có, qua `/plugins` | `/skills`, `$skill`, `/plugins` |
-| Codex IDE extension | Có | **Không** | `/skills` hoặc `$skill` |
+| Nguồn | Dùng khi |
+| --- | --- |
+| [agentskills/agentskills](https://github.com/agentskills/agentskills) | Cần kiểm chuẩn `SKILL.md`, frontmatter và tài nguyên đi kèm. |
+| [openai/plugins](https://github.com/openai/plugins) | Cần tìm ví dụ về manifest, skill đi kèm và kết nối của một plugin Codex. |
+| [openai/skills](https://github.com/openai/skills) | Cần đối chiếu ví dụ cũ. README đã đánh dấu kho này deprecated và dẫn sang `openai/plugins`. |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | Cần tìm ý tưởng workflow. Kiểm lại cách gọi, thư mục và tool dependency khi áp dụng mẫu của Copilot cho Codex. |
 
-Availability còn phụ thuộc plan, workspace policy, authentication và rollout. Hook của plugin cũng không chạy trong mọi môi trường; đặc biệt cloud-orchestrated ChatGPT Work không hỗ trợ plugin hooks.
-
-## Nhóm plugin phổ biến và hữu ích
-
-- **Knowledge và tài liệu:** Google Drive, Notion; dùng để tìm nguồn, so sánh phiên bản và tạo brief có link truy ngược.
-- **Giao tiếp:** Gmail, Slack; nên bắt đầu bằng search/read và tạo draft, chưa gửi.
-- **Developer workflow:** GitHub, Codex Security; giới hạn vào repository được phép và xác minh finding trước khi sửa.
-- **Thiết kế và sản phẩm:** Figma, SVG & 3D Design; kiểm artifact render được và còn chỉnh sửa được.
-- **Xây ứng dụng:** các ví dụ `build-web-apps`, Expo, Netlify và Remotion trong kho OpenAI Plugins cho thấy cách ghép nhiều skill với MCP/tool dependency.
-
-Tên và availability có thể đổi. Hãy kiểm Plugins Directory đang hiển thị cho tài khoản thay vì coi danh sách này là catalog cố định.
-
-## Lộ trình thực hành
-
-1. [Chọn, cài và đánh giá plugin/skill](./01-select-install-evaluate.md).
-2. [Tạo một skill nhỏ và kiểm trigger](./02-build-a-skill.md).
-3. [Thử skills và plugins dành cho software engineer](./03-popular-github-resources.md), bắt đầu với Understand Anything để khám phá codebase. Mỗi mục có cách cài, prompt mẫu và đầu ra để đối chiếu.
-
-Sau ba bài, bạn phải có một evaluation card, một skill chạy được trên dữ liệu mẫu, test trigger/negative trigger và bằng chứng rằng hành động có side effect vẫn cần review.
-
-## Nguồn chính thức
-
-- [ChatGPT Learn — Plugins](https://learn.chatgpt.com/docs/plugins)
-- [ChatGPT Learn — Build skills](https://learn.chatgpt.com/docs/build-skills)
-- [OpenAI Developers — Skills](https://developers.openai.com/plugins/concepts/skills)
-- [OpenAI Developers — Build skills](https://developers.openai.com/plugins/build/skills)
-
-Kiểm tra ngày 29/11/2026.
+Ở mỗi repo, xem bản phát hành hoặc lịch sử commit song song với số sao. Chọn một skill phù hợp với đầu vào và artifact bạn có thể kiểm. Các danh mục trong hai nhánh dẫn đến nguồn của từng workflow.

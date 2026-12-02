@@ -2,9 +2,9 @@
 
 Khóa cơ bản về cách đưa Claude vào ứng dụng. Bản tiếng Việt theo thứ tự 13 bài của Academy, từ API request đến Managed Agents và Claude Code. [Khóa gốc trên Claude Academy](https://academy.claude.com/courses/claude-platform-101)
 
-## Chuẩn bị
+## Cách đọc khóa
 
-Biết đọc code và dùng terminal. Dùng [lab Sao Mai](./practice/README.md) với Python 3.10 trở lên để mô phỏng model, policy, context và event stream. Các bài về Messages API và tool calls dùng thêm project Python đã có. Lab chạy cục bộ bằng thư viện chuẩn.
+Tài liệu giải thích cơ chế từ request/response đến quyền của tool và trạng thái của agent. Kiến thức code cơ bản giúp đọc ví dụ. [Lab Sao Mai](./practice/README.md) là tài liệu tự chọn để xem mô phỏng bằng Python 3.10 trở lên.
 
 Để chạy demo thật cần quyền truy cập Claude Console và API key. Học theo SDK và cấu hình của bài Academy tương ứng. Bài dùng Managed Agents, Skills và MCP connector cần môi trường hỗ trợ tính năng đó. API key đặt ngoài repo. Ghi rõ kết quả đo từ API và kết quả đến từ fixture.
 
@@ -40,4 +40,4 @@ Biết đọc code và dùng terminal. Dùng [lab Sao Mai](./practice/README.md)
 
 ## Tự kiểm
 
-Lưu một request mẫu, bảng so model, trace tool và log replay sự kiện. Chạy test của lab rồi trả lời [câu hỏi ôn tập có đáp án](./review-and-quiz.md). Quiz chính thức và badge nằm trên Academy.
+Dùng [câu hỏi ôn tập có đáp án](./review-and-quiz.md) để đối chiếu cách chọn model, giới hạn tool và xử lý event. Quiz chính thức và badge nằm trên Academy.

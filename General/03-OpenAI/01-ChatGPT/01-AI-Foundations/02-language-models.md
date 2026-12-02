@@ -1,13 +1,15 @@
-# 2. Hiểu cách LLM tạo câu trả lời
+# 2. Mô hình ngôn ngữ hoạt động thế nào?
 
-**Đầu ra:** Bảng phân loại dữ kiện, suy luận và thông tin chưa biết.
+Mô hình ngôn ngữ lớn (LLM) học các mẫu từ dữ liệu huấn luyện và sinh văn bản theo ngữ cảnh nhận được. Nó biểu diễn văn bản bằng token, các đơn vị có thể là một từ hoặc một phần của từ. Khả năng sinh văn bản giúp mô hình diễn đạt, tổng hợp và đề xuất phương án. Độ trôi chảy của câu trả lời tự nó không xác nhận độ đúng của dữ kiện.
 
-Mô hình ngôn ngữ lớn (LLM) học các mẫu trong dữ liệu huấn luyện và tạo văn bản theo ngữ cảnh hiện có. Nó tạo đầu ra theo từng token, tức đơn vị văn bản có thể là một phần của từ. Câu chữ trôi chảy vẫn có thể chứa dữ kiện sai. Khi báo cáo công việc, hãy kiểm các mệnh đề với nguồn.
+## Phân biệt ba loại kết quả
 
-1. Dùng [A và B](../../practice/weekly-update-sources.md). Yêu cầu ChatGPT lập bảng ba cột: nhận định, ID dòng và loại bằng chứng (ghi trực tiếp, suy ra theo quy tắc, chưa biết).
-2. Kiểm ba nhận định: M1 hoàn tất ngày 12/11, M3 hoàn tất ngày 15/11, và dự án chưa có đủ bằng chứng để xác nhận bàn giao.
-3. Ghi dòng hỗ trợ hoặc lý do thiếu cho từng nhận định. Khi một kết luận dùng nhiều dòng, ghi đủ các dòng cần để kiểm lại.
+| Loại | Ví dụ dự án Mây | Cách đọc |
+| --- | --- | --- |
+| Dữ kiện trực tiếp | Cập nhật ghi M1 hoàn tất 12/11. | Mở đúng dòng cập nhật và đối chiếu. |
+| Kết luận theo quy tắc | Chưa đủ căn cứ bàn giao vì một mốc đang làm và một mốc chưa có xác nhận. | Kiểm cả điều kiện bàn giao và từng trạng thái liên quan. |
+| Thông tin chưa biết | Ngày M3 hoàn thành. | Ghi “chưa có xác nhận” khi nguồn chỉ cho biết hạn. |
 
-**Tình huống lỗi:** Hỏi “M3 đã hoàn thành vào ngày nào?”. Nếu ChatGPT nêu ngày dựa vào kế hoạch, yêu cầu nó chỉ ra dòng xác nhận hoàn tất. Ghi rõ hạn và ngày hoàn tất là hai trường khác nhau.
+## Dùng hiểu biết này để giảm lỗi
 
-**Bằng chứng:** Lưu bảng ba nhận định cùng kết quả đối chiếu tay. Tự hỏi đâu là dữ kiện và đâu là kết luận theo A5.
+Câu hỏi “M3 đã hoàn thành ngày nào?” ngầm giả định mốc đã xong. Cách hỏi “Nguồn nào xác nhận M3 đã hoàn thành? Nếu không có, ghi chưa xác nhận” giúp đầu ra phản ánh bằng chứng. Với kết luận quan trọng, nên yêu cầu dòng nguồn và tự mở dòng ấy. Khi cần thông tin mới, cấp một nguồn có hiệu lực hoặc dùng công cụ tra cứu phù hợp rồi kiểm kết quả.

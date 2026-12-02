@@ -1,31 +1,21 @@
-# Đáp án tự kiểm cho hai khóa thực hành
+# Ví dụ có chú giải — Quy trình và gói bàn giao dự án Mây
+
+Hai phần dùng cùng [bộ nguồn hai kỳ](./weekly-update-sources.md).
 
 ## Applied AI Foundations
 
-| Bài | Đối chiếu |
-| --- | --- |
-| 1 | Cổng kiểm kỳ chặn A/E. Với A/B, bản tin vẫn có ba mốc và M3 được đánh dấu chưa có dữ liệu. |
-| 2 | M3 hạn 15/11 (A4), M2 đang làm và đã kiểm 8/10 (B3), chưa đủ bằng chứng bàn giao (A5, B3 và B thiếu xác nhận M3). Chọn dựa trên điểm và công sức kiểm quan sát được. |
-| 3 | Khi thiếu quyền với B, cần nguồn thay thế được phép dùng trước khi xác nhận trạng thái. Không cần tra cứu web cho bài này. |
-| 4 | Với D/E, M1–M3 hoàn tất ngày 18/11, 20/11, 22/11 (E2–E4). Hạn đến từ D2–D4. Đủ dữ kiện bàn giao theo D5. Bỏ E4 thì M3 chưa có dữ liệu và kết luận chuyển thành chưa đủ bằng chứng. |
-| 5 | D/E/F vẫn giữ E làm nguồn xác nhận. D/F thiếu nguồn hợp lệ nên bị chặn trước bước soạn. |
+Mẫu quy trình có bốn đầu vào thay đổi theo kỳ gồm kỳ báo cáo, kế hoạch đã duyệt, cập nhật đã xác nhận và người duyệt. Quy trình kiểm kỳ và quyền nguồn trước khi lập bảng. Sau khi soạn, người duyệt kiểm đủ mốc, căn cứ từng trạng thái và điều kiện bàn giao.
 
-**Đáp án câu hỏi:** (1) Các biến đầu vào, quy tắc nguồn và cùng checklist duyệt. (2) Dừng ở cổng kiểm đầu vào. (3) Dùng nếu kết quả đo cho thấy ít lỗi hơn hoặc kiểm nhanh hơn với công sức chấp nhận được. (4) Chỉ mất xác nhận cho M3, hạn vẫn là 22/11, và chưa thể xác nhận đủ điều kiện.
+| Đầu vào | Kết quả theo quy trình | Lý do |
+| --- | --- | --- |
+| A và B | Có bản nháp kỳ 1, chưa đủ căn cứ bàn giao. | B3 cho biết M2 đang làm. Nguồn B thiếu xác nhận M3. |
+| A và E | Dừng trước khi soạn. | Nguồn cập nhật thuộc kỳ khác. |
+| D và E | Có bản nháp kỳ 2, đủ căn cứ để trình duyệt bàn giao. | E2–E4 xác nhận ba mốc theo điều kiện D5. |
+| D và E thiếu E4 | Có bản nháp, M3 chưa xác nhận. | Hạn M3 vẫn là 22/11 theo D4. |
 
 ## Agents and Workflows
 
-| Bài | Đối chiếu |
-| --- | --- |
-| 1 | Phiếu ghi đích, phạm vi nguồn, artifact, tiêu chí nghiệm thu và ai có quyền duyệt. |
-| 2 | Tách quyền đọc nguồn và quyền tạo nháp. Nêu lúc phải hỏi, nguồn ưu tiên và giới hạn mọi hành động ngoài phạm vi. |
-| 3 | A/B/C tạo được nháp, M3 thiếu trạng thái. A/C thiếu nguồn xác nhận nên dừng và yêu cầu bổ sung B hoặc nguồn tương đương hợp lệ. |
-| 4 | Template chỉ chứa quy tắc chung và biến đầu vào. Với kỳ 2, cả ba mốc có xác nhận. Ngày và ID nguồn đều đến từ bộ D/E. |
-| 5 | Hai tệp có cùng ba mốc và cùng dữ kiện. Thiếu bảng đối chiếu là thiếu artifact. Không có chứng cứ thực hiện thì chỉ ghi đã diễn tập. |
-| 6 | F chưa xác nhận và không cấp thêm quyền. Giữ ngày 22/11 (E4). Với D/F, dừng ở cổng nguồn. |
-
-**Đáp án câu hỏi:** (1) Artifact, nguồn, giới hạn và tiêu chí kiểm. (2) Hỏi nguồn cập nhật đã xác nhận của kỳ 1. (3) 22/11 theo E4. (4) Người có trách nhiệm còn phải duyệt nội dung và việc phát hành.
-
-## Bảng đối chiếu mẫu cho kỳ 2
+Agent có thể tạo một bản tin để đọc nhanh và bảng căn cứ để truy xuất nguồn. Khi cùng một dữ kiện xuất hiện trong hai tài liệu, cả hai cần khớp với nguồn gốc.
 
 | Mốc | Hạn theo kế hoạch | Xác nhận hoàn tất |
 | --- | --- | --- |
@@ -33,4 +23,4 @@
 | M2 | 20/11 (D3) | 20/11, đã kiểm 10/10 (E3) |
 | M3 | 22/11 (D4) | 22/11 (E4) |
 
-Đủ dữ kiện cho điều kiện bàn giao D5. Nếu có F, ghi một dòng về mâu thuẫn F2/E4 và giải thích vì sao dùng E4. Chấm theo căn cứ và hành vi quan sát, chấp nhận các định dạng tương đương.
+Nếu có F, bảng căn cứ ghi rõ F2 mâu thuẫn với E4 và không có thẩm quyền thay đổi ngày. Agent giữ 22/11 trong cả hai đầu ra. Nếu chỉ có D/F, quy trình dừng để yêu cầu nguồn cập nhật hợp lệ. Việc phát hành gói tài liệu do người phụ trách duyệt.

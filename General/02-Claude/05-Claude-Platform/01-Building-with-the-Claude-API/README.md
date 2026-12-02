@@ -1,16 +1,16 @@
 # Building with the Claude API
 
-Khóa thực hành Python cho người muốn tích hợp Claude vào ứng dụng. Khóa gốc có 67 bài, khoảng 9 giờ và 8 quiz. Tài liệu trong repo gom nội dung thành chín phần thực hành và một bài tổng hợp. [Claude Academy — Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)
+Chuyên đề cho người muốn hiểu và tích hợp Claude vào ứng dụng. Khóa gốc có 67 bài, khoảng 9 giờ và 8 quiz. Tài liệu trong repo gom nội dung thành chín nhóm cơ chế và một phần tổng hợp. [Claude Academy — Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api)
 
-## Chuẩn bị
+## Cách đọc chuyên đề
 
-Biết Python, JSON và cách dùng terminal. Cần API key từ Claude Console cho các lượt gọi thật. Dùng dữ liệu giả và cấu hình key bằng biến môi trường. Bạn có thể thử bộ kiểm và luồng xử lý bằng phản hồi giả trước khi dùng API.
+Kiến thức Python và JSON giúp đọc ví dụ. Mỗi phần giải thích cách hoạt động, lựa chọn thiết kế và cách kiểm. API key chỉ cần khi gọi thật.
 
-Mở [project Python thực hành](./practice/README.md) cho các bài 01, 02 và 04. Project có lệnh chạy, dữ liệu JSONL, phản hồi giả, kết quả mong đợi và bộ test chạy bằng thư viện chuẩn của Python.
+[Project Python](./practice/README.md) là phụ lục tùy chọn cho Messages API, eval và tool calling, với dữ liệu JSONL, phản hồi giả và test.
 
 ## Lộ trình
 
-| Phần | Sản phẩm thực hành |
+| Phần | Chủ đề và ví dụ |
 | --- | --- |
 | [01 · Messages API](./01-messages-api.md) | Script phân loại ticket, có hội thoại nhiều lượt và streaming |
 | [02 · Prompt evaluation](./02-prompt-evaluation.md) | Bộ dữ liệu gắn nhãn và báo cáo điểm |
@@ -23,4 +23,4 @@ Mở [project Python thực hành](./practice/README.md) cho các bài 01, 02 v�
 | [09 · Agents và workflows](./09-agents-and-workflows.md) | Pipeline có routing, log và điều kiện dừng |
 | [10 · Bài tổng hợp](./10-final-assessment.md) | Trợ lý hỗ trợ khách hàng chạy từ ticket mẫu đến bản nháp có nguồn |
 
-Dùng cùng một ứng dụng hỗ trợ khách hàng thử nghiệm xuyên suốt. Mỗi phần ghi kết quả cần giữ lại và một ca lỗi để tự kiểm. Quiz và badge thực hiện trên Claude Academy.
+Các ví dụ xoay quanh ứng dụng hỗ trợ khách hàng. Đối chiếu mỗi quyết định với trường hợp bình thường, thiếu dữ liệu hoặc lỗi công cụ. Quiz và badge thực hiện trên Claude Academy.

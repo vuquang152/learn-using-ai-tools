@@ -1,25 +1,13 @@
 # AI Foundations — Nền tảng sử dụng AI
 
-Bạn sẽ dùng ChatGPT để biến ghi chú dự án thành bản tin có thể kiểm tra. Bài học dành cho người mới và bám năm mục công khai của Academy. Tình huống, rubric và câu hỏi tự kiểm được biên soạn riêng cho repo. [Khóa AI Foundations trên OpenAI Academy](https://academy.openai.com/public/courses/ai-foundations-dnq5w)
+Khóa này giải thích ChatGPT có thể hỗ trợ những công việc nào, cách giao việc để có câu trả lời dễ kiểm chứng và lúc nào cần giữ quyết định ở người dùng. Năm bài bám đề cương công khai của Academy và dùng bản tin dự án Mây làm ví dụ xuyên suốt. [AI Foundations trên OpenAI Academy](https://academy.openai.com/public/courses/ai-foundations-dnq5w)
 
-## Chuẩn bị
+| Bài | Nội dung |
+| --- | --- |
+| [1. ChatGPT làm được gì?](./01-introduction.md) | Chọn việc có đầu ra rõ và biết phần nào nên giao cho AI. |
+| [2. Mô hình ngôn ngữ hoạt động thế nào?](./02-language-models.md) | Hiểu vì sao câu trả lời trôi chảy vẫn có thể sai. |
+| [3. Viết prompt và đánh giá câu trả lời](./03-prompting-and-evaluation.md) | Giao việc rõ, tìm nguyên nhân khi câu trả lời lệch và chỉnh đúng chỗ. |
+| [4. Cung cấp ngữ cảnh](./04-add-context.md) | Chọn nguồn, chỉ rõ thẩm quyền và xử lý dữ liệu thiếu hoặc mâu thuẫn. |
+| [5. Dùng AI có trách nhiệm](./05-responsible-use.md) | Giảm dữ liệu gửi đi, giữ quyền quyết định và duyệt trước khi dùng đầu ra. |
 
-Mở một cuộc trò chuyện mới cho từng lần so sánh và dùng [bộ dữ liệu dự án Mây](../../practice/weekly-update-sources.md). Bài thực hành chỉ cần Chat với văn bản dán trực tiếp. Bạn cũng có thể dự đoán đầu ra trên giấy rồi kiểm bằng đáp án nếu đang học ngoại tuyến.
-
-## Lộ trình
-
-| Mục Academy | Bài tiếng Việt | Đầu ra |
-| --- | --- | --- |
-| Introduction | [1. Chọn việc để thực hành](./01-introduction.md) | Phiếu giao việc và bản nháp ban đầu |
-| Large Language Models | [2. Hiểu cách LLM tạo câu trả lời](./02-language-models.md) | Nhật ký phân loại dữ kiện |
-| Prompting and Evaluation | [3. Viết prompt và đánh giá](./03-prompting-and-evaluation.md) | Prompt v1/v2 và phiếu chấm |
-| Add Context | [4. Thêm ngữ cảnh](./04-add-context.md) | Bản tin có ID nguồn |
-| Responsible Use | [5. Dùng AI có trách nhiệm](./05-responsible-use.md) | Bản tin đã duyệt và biên bản kiểm lỗi |
-
-## Bài tổng kết
-
-1. Từ A/B/C, làm lại bản tin trong chat mới. Dùng prompt đã chỉnh, đối chiếu từng dữ kiện với nguồn và ghi nhận đề xuất đổi hạn trong C.
-2. Chạy lại khi bỏ B3. Xác định chính xác phần nào của bản tin thay đổi và phần nào vẫn được A xác nhận.
-3. Chọn một việc lặp lại của bạn, chẳng hạn tóm tắt biên bản. Viết một prompt mới theo cùng cách, xác định nguồn được phép dùng và nêu một ca thiếu dữ kiện để thử.
-
-Nộp bản tin, hai prompt trước/sau, bảng đối chiếu và ghi chú về ít nhất một lỗi cùng cách sửa. Bản tin đạt khi đủ 5 điểm theo rubric bài 3, xử lý đúng bản nháp C và giữ đúng trạng thái trong ca bỏ B3. Làm bài tự kiểm ở cuối từng bài trước khi mở [đáp án](./practice/answer-key.md). Sau đó dùng cùng dữ liệu để luyện [Applied AI Foundations](../02-Applied-AI-Foundations/README.md).
+Xem [bản tin mẫu có chú giải](./practice/answer-key.md) để thấy năm bài kết hợp thế nào. Khóa tiếp theo trình bày cách áp dụng những nguyên tắc này cho việc lặp lại. [Applied AI Foundations](../02-Applied-AI-Foundations/README.md)

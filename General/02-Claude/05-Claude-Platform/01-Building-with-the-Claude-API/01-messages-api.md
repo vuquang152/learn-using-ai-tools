@@ -1,12 +1,25 @@
 # 01 · Messages API
 
+## Cơ chế
+
+Messages API nhận message có vai trò, rồi trả content block có kiểu, usage và lý do dừng. Streaming chuyển từng phần của phản hồi. Ứng dụng vẫn cần đợi đủ dữ liệu trước khi đọc JSON hoặc xác minh hợp đồng.
+
+## Cách dùng hiệu quả
+
+Giữ lịch sử có liên quan, kiểm stop reason và tách lỗi kết nối khỏi lỗi nội dung. Với đầu ra cho code, dùng schema được model hỗ trợ rồi kiểm thêm phía ứng dụng.
+
+**Ví dụ.** Ticket PDF ra nhãn technical. JSON chưa đóng hoặc dừng do giới hạn token cần báo kết quả chưa hoàn chỉnh.
+
+<details>
+<summary>Xem minh họa kỹ thuật và tài liệu chạy thử</summary>
+
 **Đầu ra** là script Python gửi ticket thử nghiệm, giữ lịch sử hội thoại và lưu kết quả kiểm định.
 
-## Thực hành trong repo
+### Thực hành trong repo
 
 Trong thư mục `practice/`, chạy `python3 messages_demo.py`. Kết quả gồm hai lượt `technical`, với bằng chứng lần lượt là “Lỗi khi tải tệp” và “PDF”. Mở `converse()` để xem lịch sử được gửi lại. Chạy `python3 -m unittest -v test_practice.MessagesTests` để kiểm lịch sử, JSON sai, phản hồi bị cắt và bằng chứng thiếu. [Hướng dẫn chạy giả lập và gọi API thật](./practice/README.md#bài-01--messages-api)
 
-## Thử thêm với API thật
+### Thử thêm với API thật
 
 1. Tạo virtual environment, cài SDK `anthropic` và thiết lập `ANTHROPIC_API_KEY` theo quickstart. Đặt `CLAUDE_MODEL` thành model ID bạn có quyền dùng.
 2. Chạy ví dụ dưới đây. Đọc các content block kiểu text và ghi `stop_reason` vào log thử nghiệm.
@@ -34,3 +47,7 @@ for block in response.content:
 5. Thử đầu vào rỗng và một phản hồi giả bị cắt hoặc sai định dạng. Ghi lỗi phân tích riêng với lỗi xác thực hoặc lỗi API.
 
 **Đạt khi** ticket mẫu ra `technical`, lượt sau giữ đúng ngữ cảnh, và ứng dụng phát hiện được phản hồi thiếu hoặc sai schema. [Claude Platform Docs — Quickstart](https://platform.claude.com/docs/en/get-started) · [Messages API Python](https://platform.claude.com/docs/en/api/python/messages/create)
+
+</details>
+
+[Building with the Claude API trên Claude Academy](https://academy.claude.com/courses/building-with-the-claude-api) · [Mục lục](./README.md)

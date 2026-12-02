@@ -2,7 +2,7 @@
 
 Roadmap dùng năm nhóm trên [OpenAI Academy Courses](https://academy.openai.com/pages/courses?linkMenu=Courses) để xác định thứ tự biên soạn. Nội dung vẫn nằm trong [thư mục theo sản phẩm](./README.md) để dễ tra cứu. Academy là nguồn cho mục tiêu, thứ tự và phạm vi khóa học; tài liệu OpenAI chính thức được dùng để kiểm tra thao tác sản phẩm và API có thể thay đổi.
 
-Mức “Đủ đề cương công khai” xác nhận bản tiếng Việt có bài thực hành, tình huống lỗi và cách tự kiểm cho các mục đề cương công khai. Assessment và badge chính thức nằm trên Academy.
+Mức “Đủ đề cương công khai” cho biết bản tiếng Việt có nội dung cho từng mục công khai của Academy. Ba khóa nền tảng trình bày lý thuyết, cách dùng và ví dụ có chú giải. Assessment và badge chính thức nằm trên Academy.
 
 ## 1. Apply AI at Work
 
@@ -14,7 +14,7 @@ Học ba khóa theo thứ tự từ hiểu nền tảng, biến prompt thành wo
 | 2 | [Applied AI Foundations](https://academy.openai.com/public/courses/applied-ai-foundations-szsmv) | Từ prompt đến workflow, mô hình suy luận, chọn khả năng, thiết kế và kiểm soát quy trình | Đủ 5/5 mục công khai. [Bản tiếng Việt](./01-ChatGPT/02-Applied-AI-Foundations/README.md) |
 | 3 | [Agents and Workflows](https://academy.openai.com/public/courses/agents-and-workflows-y0qoc) | Chuyển sang giao việc, mô tả nhiệm vụ, thêm ngữ cảnh và soạn nháp, cải thiện và chia sẻ, dùng Work, dùng có trách nhiệm | Đủ 6/6 mục công khai. [Bản tiếng Việt](./02-ChatGPT-Work/01-Agents-and-Workflows/README.md) |
 
-Trước lần rà soát này, ChatGPT, research brief và ChatGPT Work đã có bài minh họa. Các khoảng trống chính là kiến thức LLM và đánh giá prompt, quy trình chạy lại trên kỳ mới, chọn khả năng theo bước, giao việc cho agent có ranh giới và kiểm nhiều đầu ra. Các bài mới dùng [bộ nguồn hai kỳ](./practice/weekly-update-sources.md) để kiểm các năng lực này.
+Các ví dụ xuyên suốt cho thấy cách xử lý nguồn mâu thuẫn, dùng lại quy trình cho kỳ mới và duyệt đầu ra của agent. [Bộ nguồn minh họa hai kỳ](./practice/weekly-update-sources.md)
 
 ## 2. Learn the latest
 

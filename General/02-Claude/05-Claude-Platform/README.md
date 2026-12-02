@@ -2,7 +2,7 @@
 
 ## Khóa học
 
-| Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
+| Khóa trên Claude Academy | Nội dung | Nội dung trong repo |
 | --- | --- | --- |
 | [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | Làm quen với Claude Platform và API. | [Lộ trình đủ 13 bài và lab Python](./02-Claude-Platform-101/README.md) |
 | [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | Xây ứng dụng với Messages API, evals, tool use, RAG, MCP và agents. | [Lộ trình và project Python](./01-Building-with-the-Claude-API/README.md) |
@@ -13,11 +13,16 @@
 | [Claude with Amazon Bedrock](https://academy.claude.com/courses/claude-with-amazon-bedrock) | Xây ứng dụng dùng Claude qua Amazon Bedrock. | — |
 | [Claude on Google Cloud](https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai) | Xây ứng dụng dùng Claude trên Google Cloud. | — |
 
-## Lộ trình thực hành
+## Lộ trình theo mức độ
 
 Bắt đầu với [Claude Platform 101](./02-Claude-Platform-101/README.md). [Building with the Claude API](./01-Building-with-the-Claude-API/README.md) nằm ở giai đoạn chuyên sâu của roadmap. Bài khởi động dưới đây làm quen với tình huống dùng xuyên suốt.
 
 ## Bài khởi động
+
+Một request phù hợp khi chỉ cần phân loại một ticket. Workflow phù hợp khi cần thêm các bước kiểm và phân luồng cố định. Agent phù hợp khi bước tiếp theo phụ thuộc vào quan sát hoặc công cụ. Cùng một ca, hãy chọn cách đơn giản nhất giữ được phép kiểm.
+
+<details>
+<summary>Xem ví dụ phân loại ticket</summary>
 
 **Đầu ra** là bảng thử prompt phân loại yêu cầu hỗ trợ với các nhãn `billing`, `technical` và `needs_clarification`.
 
@@ -27,3 +32,5 @@ Bắt đầu với [Claude Platform 101](./02-Claude-Platform-101/README.md). [B
 4. Lưu phiên bản prompt, model đã chọn, kết quả mong đợi và kết quả thực tế. Bài đạt khi ba câu mẫu ra đúng ba nhãn theo thứ tự và đầu vào rỗng có cách xử lý rõ.
 
 Nguồn: [Claude Platform](https://academy.claude.com/products/platform). Khóa học ở đây cũng có các nhánh Amazon Bedrock và Google Cloud khi cần triển khai theo hạ tầng cụ thể.
+
+</details>

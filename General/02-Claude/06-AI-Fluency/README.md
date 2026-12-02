@@ -2,9 +2,15 @@
 
 Các khóa dùng chung khi làm việc với AI, gồm khung 4D, năng lực và giới hạn của AI, cách phối hợp với agent và các chương trình theo vai trò. Có thể học cùng [Foundations của General](../../01-Foundations/README.md).
 
+## Khung dùng AI trong công việc
+
+Delegation giúp quyết định việc nào giao AI và quyết định nào người dùng giữ. Description mô tả đầu ra, ngữ cảnh và tiêu chí. Discernment kiểm kết quả bằng dữ liệu hoặc phép thử. Diligence quản lý mức tự chủ, quyền và trách nhiệm khi dùng kết quả. Khi cùng nhóm dùng agent, cần thống nhất mục tiêu, phạm vi công cụ và điểm chuyển về người duyệt. [AI Fluency trên Claude Academy](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
+Ví dụ, giao tạo bản nháp nhưng giữ quyết định công bố. Nêu nguồn và định dạng, kiểm từng dữ kiện quan trọng, rồi xác nhận ai chịu trách nhiệm duyệt. Nếu kết quả sai lặp lại, chỉnh nguyên nhân và kiểm lần sau bằng cùng tiêu chí.
+
 ## Nền tảng và cộng tác
 
-| Khóa trên Claude Academy | Nội dung | Thực hành trong repo |
+| Khóa trên Claude Academy | Nội dung | Nội dung trong repo |
 | --- | --- | --- |
 | [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Áp dụng bốn năng lực 4D khi làm việc với AI. | [Bài giao việc dùng chung](../../01-Foundations/01-context-and-delegation.md) |
 | [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | Hiểu năng lực và giới hạn của hệ thống AI. | — |

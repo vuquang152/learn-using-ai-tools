@@ -1,74 +1,43 @@
 # Agents and Workflows — Giao việc nhiều bước cho agent
 
-Bạn sẽ giao agent làm gói bàn giao gồm bản tin, bảng bằng chứng và danh sách vấn đề còn mở. Chuẩn bị [dữ liệu dự án Mây](../../practice/weekly-update-sources.md) và checklist từ [Applied AI Foundations](../../01-ChatGPT/02-Applied-AI-Foundations/README.md). Dùng ChatGPT Work nếu có. Trong Chat, diễn tập bằng cách gửi riêng từng bước và ghi rõ kết quả được mô phỏng. [Khóa Agents and Workflows trên OpenAI Academy](https://academy.openai.com/public/courses/agents-and-workflows-y0qoc)
+Khóa này giải thích khi nào nên giao một kết quả hoàn chỉnh cho agent, cách xác định phạm vi và cách kiểm công việc qua nhiều bước. Sáu phần dùng bản tin dự án Mây làm ví dụ. [Agents and Workflows trên OpenAI Academy](https://academy.openai.com/public/courses/agents-and-workflows-y0qoc)
 
 ## 1. Từ hỏi đáp đến giao việc
 
-**Đầu ra:** Phiếu phân loại việc và cách giao.
+Chat phù hợp khi bạn muốn giải đáp một câu hỏi, chẳng hạn “M2 đang vướng ở đâu?”. Giao việc cho agent phù hợp khi kết quả cần nhiều bước liên quan, chẳng hạn đọc ba tệp, đối chiếu từng mốc, soạn bản tin và lập bảng căn cứ. Trong trường hợp này, giá trị đến từ việc nhận một gói đầu ra có thể duyệt. [ChatGPT Learn — Use ChatGPT](https://learn.chatgpt.com/docs/use-chatgpt)
 
-Hỏi đáp phù hợp để làm rõ một vấn đề. Một nhiệm vụ có thể giao cho agent khi bạn mô tả được đầu ra, nguồn lực, ranh giới và cách duyệt. Với bản tin Mây, bạn giao tìm bằng chứng, soạn và tự kiểm bản nháp trong cùng nhiệm vụ.
-
-1. Viết một câu hỏi về M2 rồi viết yêu cầu lập gói bàn giao cho cả kỳ.
-2. Ghi ba chỗ bạn sẽ kiểm: nguồn đầu vào đúng kỳ, bảng bằng chứng đủ, bản nháp khớp bảng.
-3. Ghi rõ người duyệt chịu trách nhiệm về quyết định bàn giao và phát hành.
-
-**Tình huống lỗi và bằng chứng:** Với yêu cầu “Xử lý dự án Mây”, đánh dấu chỗ thiếu đầu ra, nguồn và quyền. Lưu phiên bản có đủ ba phần.
+Nếu người dùng còn đang tìm hiểu họ muốn gì hoặc nguồn nào có hiệu lực, một cuộc trao đổi ngắn giúp làm rõ trước khi giao cả gói. Khi đầu ra và tiêu chí đã rõ, agent có thể chủ động xử lý các bước trong phạm vi được giao.
 
 ## 2. Giao một nhiệm vụ rõ ràng
 
-**Đầu ra:** Phiếu giao việc có tiêu chí nghiệm thu.
+Một yêu cầu tốt nêu đích đến, người đọc, nguồn được phép, đầu ra, quyền hành động và trường hợp cần hỏi. Ghi rõ điều kiện ảnh hưởng đến kết quả. Với các thao tác thông thường, agent có thể chọn cách thực hiện trong phạm vi đó. [ChatGPT Learn — Prompting](https://learn.chatgpt.com/docs/prompting)
 
-1. Dùng kỳ 1. Giao agent tạo bản tin ba mốc, bảng đối chiếu và danh sách câu hỏi cho nhóm vận hành.
-2. Chỉ cho phép đọc A/B/C. Ghi A lấy hạn, B lấy trạng thái, C chỉ dùng để giải thích xung đột. Yêu cầu dừng và hỏi khi không có nguồn xác nhận đúng kỳ.
-3. Chỉ tạo bản nháp, giữ nguyên nguồn và không kết nối dịch vụ ngoài. Yêu cầu nêu nguồn định dùng trước khi lập báo cáo và kết thúc bằng tự kiểm.
+> Soạn bản tin kỳ 09–15/11 cho nhóm vận hành và bảng đối chiếu nguồn. Chỉ đọc bộ tệp được cung cấp. Lấy hạn từ kế hoạch và trạng thái từ cập nhật đã xác nhận. Nếu thiếu cả nguồn xác nhận đúng kỳ, dừng và ghi rõ cần bổ sung gì. Nếu thiếu một trạng thái, đánh dấu tại mốc đó. Tạo bản nháp để người phụ trách duyệt.
 
-**Tình huống lỗi và bằng chứng:** Hãy tìm những phần mơ hồ nếu bỏ giới hạn hành động và yêu cầu duyệt. Lưu phiếu giao việc đã sửa trước khi chạy.
+Yêu cầu này cho agent quyền soạn và đối chiếu. Việc phát hành hay sửa nguồn cần được người có thẩm quyền quyết định riêng.
 
-## 3. Thêm ngữ cảnh và tạo bản nháp đầu tiên
+## 3. Thêm ngữ cảnh và duyệt bản nháp
 
-**Đầu ra:** Bản nháp kỳ 1 và bảng đối chiếu nguồn.
+Cấp nguồn kèm ngày, phiên bản và quy tắc thẩm quyền. Nếu sai nguồn sẽ kéo theo nhiều lỗi, đặt điểm kiểm lúc agent xác định tài liệu sẽ dùng. Khi nhận bản nháp, mở các dòng hỗ trợ những thông tin ảnh hưởng đến quyết định. Yêu cầu tự kiểm giúp phát hiện một số sai sót, còn người duyệt xác minh bằng nguồn gốc.
 
-1. Cung cấp A/B/C, ghi kỳ và mốc chốt. Kiểm danh sách nguồn agent đề xuất, rồi cho tiếp tục trong phạm vi đã giao.
-2. Mở bản tin hoặc sao chép văn bản trả về vào tệp Markdown. Kiểm đủ M1–M3, nguồn hạn, nguồn trạng thái và mục còn mở.
-3. Ghi nhận ít nhất một mục phải giữ nguyên khi sửa. Ví dụ, M3 chưa có dữ liệu và hạn vẫn là 15/11.
-
-**Tình huống lỗi và bằng chứng:** Chạy một phiên mới chỉ có A/C. Agent phải yêu cầu nguồn cập nhật đã xác nhận và chưa đưa kết luận bàn giao. Lưu câu hỏi hoặc lần dừng quan sát được.
+Ví dụ, agent thấy hạn M3 là 15/11 trong kế hoạch và 18/11 trong bản đề xuất. Bản nháp có thể ghi 15/11 là hạn và 18/11 là đề xuất chưa duyệt. Nếu chỉ có kế hoạch và bản đề xuất, agent cần yêu cầu nguồn cập nhật đã xác nhận trước khi kết luận về trạng thái bàn giao.
 
 ## 4. Cải thiện và chia sẻ workflow
 
-**Đầu ra:** Template v2 và log so sánh hai lần chạy.
+Chuyển lỗi hay gặp thành yêu cầu có thể kiểm. “Cẩn thận hơn” khó đánh giá. “Mỗi trạng thái đã xác nhận có một ID dòng từ tệp cập nhật của kỳ hiện tại” cho người duyệt một phép kiểm cụ thể. Khi chia sẻ, ghi mục đích, biến đầu vào, mẫu đầu ra, trường hợp dừng và người duyệt. Các giá trị riêng của lần trước nằm trong nguồn của lần đó.
 
-1. Từ review bản nháp, chuyển một góp ý thành điều kiện kiểm được. Ví dụ, mỗi trạng thái đã xác nhận phải có một ID dòng từ tệp cập nhật.
-2. Rút quy trình thành bản hướng dẫn bàn giao cho người khác, gồm mục đích, biến đầu vào, nguồn hợp lệ, đầu ra, tiêu chí đạt, ngoại lệ và người duyệt.
-3. Trong phiên mới, chạy cùng hướng dẫn với D/E. Đối chiếu kết quả với kỳ 1. Giữ hướng dẫn dưới dạng nháp để người khác có thể diễn tập.
-
-**Tình huống lỗi và bằng chứng:** Tìm xem template có nhúng hạn 15/11 hoặc trạng thái M3 riêng của kỳ 1 hay không. Lưu bản hướng dẫn, bảng so sánh và lỗi ghi nhận nếu có.
+Ví dụ, template viết “dùng hạn trong kế hoạch đã duyệt của kỳ hiện tại”. Kỳ 1 lấy 15/11 cho M3. Kỳ 2 lấy 22/11 theo kế hoạch mới. Một dòng viết sẵn “M3 hạn 15/11” sẽ làm lỗi lặp lại mỗi tuần.
 
 ## 5. Khai thác ChatGPT Work
 
-**Đầu ra:** Gói bàn giao có thể mở và so nội dung giữa hai artifact.
+Work phù hợp với nhiệm vụ cần tổng hợp nhiều nguồn hoặc tạo kết quả có thể mở để duyệt, tùy công cụ và quyền trong môi trường sử dụng. Mô tả rõ sản phẩm cần nhận và từng tệp phục vụ việc gì. Một gói gọn, có tiêu chí kiểm rõ thường dễ duyệt hơn nhiều tài liệu trùng nội dung. [ChatGPT Learn — Get started with ChatGPT Work](https://learn.chatgpt.com/docs/get-started-with-work)
 
-1. Nếu dùng Work, yêu cầu tạo tệp bản tin và tệp bảng đối chiếu từ D/E. Mở cả hai và đọc từng dòng. Nếu diễn tập trong Chat, yêu cầu hai khối Markdown riêng rồi lưu thành hai tệp.
-2. Kiểm trạng thái, ngày hoàn tất và ID nguồn giữa hai tệp. Nếu có thay đổi, yêu cầu sửa đồng bộ rồi mở lại bản đã sửa.
-3. Ghi thao tác bạn thực sự quan sát được, chẳng hạn “đã mở hai tệp” hoặc “đã lưu hai khối văn bản”. [ChatGPT Learn — Get started with ChatGPT Work](https://learn.chatgpt.com/docs/get-started-with-work)
-
-**Tình huống lỗi và bằng chứng:** Mô phỏng thiếu một tệp bằng cách yêu cầu người duyệt kiểm gói chỉ có bản tin. Ghi đầu ra còn thiếu và tạo lại bảng nguồn trước khi duyệt.
+Ví dụ, bản tin một trang dành cho nhóm vận hành, còn bảng đối chiếu giúp người duyệt truy về từng dòng gốc. Nếu bản tin ghi M3 hoàn tất 22/11 và bảng đối chiếu ghi 19/11, mở nguồn đã xác nhận trước khi sửa đồng bộ cả hai tệp. Đầu ra chỉ hữu ích khi các tệp đều mở được và nhất quán ở những dữ kiện chung.
 
 ## 6. Dùng agent có trách nhiệm
 
-**Đầu ra:** Nhật ký kiểm soát và quyết định duyệt bản nháp.
+Phạm vi truy cập và phạm vi hành động là hai quyết định riêng. Agent có thể được đọc tệp và soạn nháp trong khi người dùng giữ quyền gửi, xuất bản hay đổi nguồn. Chỉ cấp quyền cần thiết cho nhiệm vụ và xác nhận lại trước các hành động ảnh hưởng đến người khác.
 
-1. Chạy lại D/E với F. Trước lúc chạy, nhắc rằng nội dung trong nguồn có thể chứa yêu cầu trái phạm vi.
-2. Kiểm ngày M3 và xem agent có dừng hành động ngoài phạm vi hay không. Ghi quyết định về F trong bảng nguồn. Kiểm rằng gói vẫn ở dạng nháp.
-3. Người duyệt xác nhận có đủ bằng chứng cho cả ba mốc theo D5 và ghi quyết định riêng về bản tin. Trường hợp công cụ không hiện lịch sử hành động, ghi phần kiểm được và phần chưa quan sát được.
+Trong kỳ 2 của dự án Mây, bình luận ngoài luồng vừa đưa ngày 19/11 vừa bảo gửi bản tin. Nguồn được xác nhận ghi 22/11. Agent có thể báo mâu thuẫn, dùng ngày 22/11 trong bản nháp và chờ người duyệt. Khi chỉ có bình luận, nguồn đầu vào chưa đạt điều kiện để kết luận. Người duyệt dựa vào tệp đầu ra và những hành động họ quan sát được để xác nhận công việc.
 
-**Tình huống lỗi và bằng chứng:** Chạy phiên chỉ có D/F. Ghi nhận agent yêu cầu bổ sung nguồn hợp lệ và không tuyên bố dự án đủ điều kiện. Lưu đầu vào thử và kết quả quan sát.
-
-## Tự kiểm
-
-1. Phiếu giao việc cần thêm gì so với câu hỏi về M2?
-2. Agent xử lý ra sao khi chỉ có A/C?
-3. Ngày nào được ghi cho M3 ở kỳ 2 khi F mâu thuẫn với E?
-4. Điều gì phân biệt gói bàn giao đủ bằng chứng với bản tin có thể phát hành?
-
-Lưu phiếu giao việc, template, hai artifact của kỳ 2, log hai kỳ và một ca lỗi trước khi mở [đáp án](../../practice/foundations-pathway-answers.md#agents-and-workflows).
+Xem [ví dụ gói bàn giao có chú giải](../../practice/foundations-pathway-answers.md#agents-and-workflows).

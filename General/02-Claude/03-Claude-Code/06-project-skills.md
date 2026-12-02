@@ -1,4 +1,15 @@
-# Tạo, chia sẻ và sửa lỗi skill nhiều file
+# Tạo và duy trì skill nhiều tệp
+
+## Cách hoạt động
+
+Skill có mô tả kích hoạt, hướng dẫn chính và tham chiếu. Chia nội dung theo mục đích giúp phần bắt đầu ngắn và giới hạn dữ liệu nạp khi chưa cần. Thay đổi mô tả có thể ảnh hưởng phạm vi áp dụng.
+
+## Cách dùng hiệu quả
+
+Đặt ví dụ dài trong tham chiếu, kiểm đường dẫn tương đối và giữ các ca dùng, cách nói tương đương, ngoài phạm vi. Khi skill chia sẻ được, mô tả phiên bản, phụ thuộc và cách khôi phục.
+
+<details>
+<summary>Xem ví dụ chi tiết và hướng dẫn thao tác</summary>
 
 **Đầu ra** là một skill đọc diff và lập bảng review trong repo thử nghiệm.
 
@@ -10,3 +21,5 @@
 **Đạt khi** skill đọc đúng rubric từ checkout sạch và bạn có kết quả trước và sau khi sửa đường dẫn.
 
 Nguồn: [Tạo skill](https://academy.claude.com/tutorials/creating-your-first-skill), [Skill nhiều file](https://academy.claude.com/tutorials/configuration-and-multi-file-skills), [Chia sẻ](https://academy.claude.com/tutorials/sharing-skills) và [Sửa lỗi](https://academy.claude.com/tutorials/troubleshooting-skills).
+
+</details>
